@@ -1,0 +1,57 @@
+.card {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(12px);
+  border-radius: 20px;
+  padding: 30px 20px;
+  text-align: center;
+  transition: all 0.4s ease;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* 🔥 Smooth Hover Animation */
+.card:hover {
+  transform: translateY(-12px) scale(1.03);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+}
+
+/* Icon Styling */
+.icon {
+  font-size: 40px;
+  margin-bottom: 15px;
+  color: #ff7a18;
+  transition: transform 0.3s ease;
+}
+
+.card:hover .icon {
+  transform: rotate(10deg) scale(1.2);
+}
+
+/* Title */
+.title {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+/* Content */
+.content {
+  font-size: 14px;
+  color: #ddd;
+  margin-bottom: 20px;
+}
+
+/* Button */
+.button {
+  background: linear-gradient(135deg, #ff7a18, #ffb347);
+  border: none;
+  padding: 10px 20px;
+  border-radius: 10px;
+  color: white;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.button:hover {
+  transform: scale(1.1);
+  background: linear-gradient(135deg, #ff5e00, #ffa500);
+}
